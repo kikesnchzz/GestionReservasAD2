@@ -5,7 +5,7 @@ import java.sql.DriverManager;
 import java.sql.SQLException;
 
 public class ConexionBD {
-    private static final String URL = "jdbc:mariadb://localhost:3307/gestion_reservas_centro";
+    private static final String URL = "jdbc:mariadb://localhost:3306/gestion_reservas_centro";
     private static final String USER = "reservas";
     private static final String PASS = "reservas";
 

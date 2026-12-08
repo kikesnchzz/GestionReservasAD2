@@ -9,13 +9,13 @@ de un centro educativo sobre una base de datos MariaDB mediante JDBC.
 |---|---|
 | SGBD | MariaDB |
 | Base de datos | `gestion_reservas_centro` |
-| URL JDBC | `jdbc:mariadb://localhost:3307/gestion_reservas_centro` |
+| URL JDBC | `jdbc:mariadb://localhost:3306/gestion_reservas_centro` |
 | Usuario / contraseña | `reservas` / `reservas` |
 | Script | `sql/gestion_reservas.sql` |
 | Driver | `org.mariadb.jdbc:mariadb-java-client` |
 
 La configuracion de conexion (URL, usuario y contraseña) esta en las constantes de `dao/ConexionBD`.
-Si tu MariaDB usa otro puerto o usuario, cambia esas constantes.
+Por defecto usa el puerto estandar de MariaDB (3306). Si el tuyo es otro, cambia esas constantes.
 
 ## Estructura
 
