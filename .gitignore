@@ -37,3 +37,9 @@ build/
 
 ### Mac OS ###
 .DS_Store
+### Docker ###
+docker-compose.yml
+docker-compose.*.yml
+compose.yml
+Dockerfile
+.dockerignore
